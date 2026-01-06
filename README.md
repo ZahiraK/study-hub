@@ -363,16 +363,4 @@ const ExpensiveChild = memo(function ExpensiveChild({ data }) {
 | `useMemo` | Memoize values | When dependencies change |
 | `useCallback` | Memoize functions | When dependencies change |
 
----
-
-## Best Practices for StudyHub Manager
-
-1. **useState**: Use for simple form inputs and toggle states
-2. **useReducer**: Implement for task management (CRUD operations)
-3. **useEffect**: Persist tasks to localStorage and handle authentication
-4. **useContext**: Manage theme (light/dark mode) globally
-5. **useMemo**: Optimize filtering and searching of tasks
-6. **useCallback**: Stabilize callback functions passed to memoized components
-7. **useRef**: Manage focus in TaskForm and store previous values
-
 This documentation serves as both a learning resource and a reference for implementing the StudyHub Manager application.
