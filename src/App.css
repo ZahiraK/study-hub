@@ -1,0 +1,120 @@
+:root {
+  /* Light Theme (default) */
+  --primary-pink: #ffcfe0;
+  --soft-pink: #ffe6ef;
+  --light-pink: #fff0f5;
+  --pink-accent: #ff80ab;
+  --dark-pink: #d9578c;
+  --lavender: #e6e6ff;
+  --mint: #e0ffe8;
+  --text-dark: #5a5a7a;
+  --text-light: #8888aa;
+  --white: #ffffff;
+  --bg-color: #fff0f5;
+  --card-bg: #ffffff;
+  --input-bg: #ffffff;
+  --shadow: rgba(255, 128, 171, 0.1);
+  --border-color: #ffcfe0;
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+}
+
+/* Dark Theme Variables */
+.dark {
+  --primary-pink: #d9578c;
+  --soft-pink: #6d3b52;
+  --light-pink: #4a2c3a;
+  --pink-accent: #ff6ba3;
+  --dark-pink: #ff80ab;
+  --lavender: #5a4a6d;
+  --mint: #3a5a4a;
+  --text-dark: #e6e6ff;
+  --text-light: #b8b8d6;
+  --white: #2a1e2c;
+  --bg-color: #1a1418;
+  --card-bg: #2a1e2c;
+  --input-bg: #3a2a3c;
+  --shadow: rgba(0, 0, 0, 0.3);
+  --border-color: #4a2c3a;
+}
+
+/* Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg-color);
+  min-height: 100vh;
+  color: var(--text-dark);
+  line-height: 1.6;
+}
+
+.App {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* App Container */
+.app-container {
+  width: 100%;
+  max-width: 800px;
+  background: var(--card-bg);
+  border-radius: var(--radius-lg);
+  box-shadow: 0 10px 30px var(--shadow);
+  overflow: hidden;
+  border: 2px solid var(--border-color);
+}
+
+.main-content {
+  padding: 30px;
+  min-height: 500px;
+}
+
+.content-card {
+  background: var(--light-pink);
+  border-radius: var(--radius-md);
+  padding: 25px;
+  border: 1px solid var(--border-color);
+}
+
+/* Footer */
+.app-footer {
+  text-align: center;
+  padding: 20px;
+  background: linear-gradient(to right, var(--primary-pink), var(--lavender));
+  color: var(--text-dark);
+  font-size: 0.9em;
+  letter-spacing: 0.5px;
+}
+
+.app-footer p {
+  opacity: 0.8;
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 60px 20px;
+  color: var(--text-light);
+}
+
+.empty-state::before {
+  content: "🌸";
+  font-size: 48px;
+  display: block;
+  margin-bottom: 20px;
+  opacity: 0.5;
+}
+
+.dark .empty-state::before {
+  content: "🌙";
+}
